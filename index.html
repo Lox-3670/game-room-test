@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Game Room 홈">
+      <span class="brand-mark">GR</span>
+      <span class="brand-text">GAME ROOM</span>
+    </a>
+    <nav class="nav-links" aria-label="주요 메뉴">
+      <a class="active" href="index.html">HOME</a>
+      <button id="openGameList" type="button">GAME LIST</button>
+      <a href="guide.html">GUIDES</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="추천 게임">
+      <div class="hero-backdrop" id="heroBackdrop"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow" id="heroGenre">FAST-PACED ACTION</p>
+        <h1 id="heroTitle">ULTRAKILL</h1>
+        <p id="heroDescription">스타일리시한 전투와 빠른 이동이 핵심인 하이퍼 FPS.</p>
+        <div class="hero-actions">
+          <a class="primary-button" id="startGuide" href="guide.html?game=ultrakill">START GUIDE</a>
+          <button class="secondary-button" id="nextGame" type="button">NEXT GAME</button>
+        </div>
+      </div>
+      <div class="hero-index" aria-live="polite">
+        <span id="currentSlide">01</span><span class="divider">/</span><span id="totalSlides">05</span>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FEATURED</p>
+          <h2>메인 추천 게임</h2>
+        </div>
+        <p>지금 바로 시작하기 좋은 다섯 가지 게임을 골랐습니다.</p>
+      </div>
+      <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+  </main>
+
+  <aside class="game-drawer" id="gameDrawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <p class="eyebrow">LIBRARY</p>
+          <h2>GAME LIST</h2>
+        </div>
+        <button class="drawer-close" id="closeGameList" type="button" aria-label="게임 목록 닫기">×</button>
+      </div>
+      <label class="search-label" for="gameSearch">게임 검색</label>
+      <input id="gameSearch" type="search" placeholder="게임 이름을 입력하세요">
+      <div class="game-list" id="gameList"></div>
+    </div>
+  </aside>
+
+  <script src="guide-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
