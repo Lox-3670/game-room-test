@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Game Room 게임별 입문 가이드">
+  <title>Game Guide | Game Room</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <header class="guide-header">
+    <a class="brand" href="index.html"><span class="brand-mark">GR</span><span>GAME ROOM</span></a>
+    <nav><a href="index.html">HOME</a><button id="list-toggle" type="button">GAME LIST</button></nav>
+  </header>
+  <aside id="guide-list" class="guide-list" aria-label="게임 가이드 목록"></aside>
+  <main id="guide-root">
+    <section class="guide-hero">
+      <img id="guide-image" alt="">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">BEGINNER GUIDE ARCHIVE</p>
+        <h1 id="guide-title"></h1>
+        <p id="guide-overview"></p>
+        <div class="meta-row"><span id="guide-genre"></span><span id="guide-difficulty"></span><span id="guide-players"></span><span id="guide-age"></span></div>
+        <div class="hero-actions"><a id="download-link" target="_blank" rel="noopener noreferrer">공식 다운로드 / 구매</a><button id="all-guides" type="button">다른 게임 보기</button></div>
+      </div>
+    </section>
+    <section class="content-grid">
+      <nav class="section-nav">
+        <p>CONTENTS</p>
+        <a href="#start">01 시작하기</a><a href="#controls">02 기본 조작</a><a href="#route">03 추천 진행 순서</a><a href="#tips">04 핵심 팁</a><a href="#mistakes">05 초보 실수</a><a href="#dlc">06 DLC·추가 콘텐츠</a>
+      </nav>
+      <article class="guide-content">
+        <section id="start"><span class="section-number">01</span><h2>시작하기</h2><ol id="start-list"></ol></section>
+        <section id="controls"><span class="section-number">02</span><h2>기본 조작</h2><div id="control-list" class="control-list"></div><p class="note">키 배치는 플랫폼과 사용자 설정에 따라 달라질 수 있습니다. 게임 내 설정에서 실제 키를 확인하세요.</p></section>
+        <section id="route"><span class="section-number">03</span><h2>추천 진행 순서</h2><ol id="route-list" class="route-list"></ol></section>
+        <section id="tips"><span class="section-number">04</span><h2>핵심 팁</h2><ul id="tip-list"></ul></section>
+        <section id="mistakes"><span class="section-number">05</span><h2>초보자가 자주 하는 실수</h2><ul id="mistake-list" class="warning-list"></ul></section>
+        <section id="dlc"><span class="section-number">06</span><h2>DLC·추가 콘텐츠</h2><ul id="dlc-list"></ul><p class="note">DLC 구성과 연령 심의는 지역·플랫폼·업데이트 시점에 따라 달라질 수 있으므로 구매 전 공식 판매 페이지를 확인하세요.</p></section><section class="download-panel"><p>READY TO PLAY?</p><h2 id="download-title"></h2><p>아래 버튼은 제작사 또는 공식 판매 플랫폼으로 연결됩니다.</p><a id="download-link-bottom" target="_blank" rel="noopener noreferrer">공식 페이지에서 다운로드</a></section>
+      </article>
+    </section>
+  </main>
+  <script src="guide-data.js"></script><script src="guide.js"></script>
+</body>
+</html>

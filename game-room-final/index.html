@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Game Room - 게임 입문 가이드 아카이브">
+  <title>Game Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Game Room 홈">
+        <span class="brand-mark"><b>GR</b></span>
+        <span class="brand-name">GAME ROOM</span>
+      </a>
+
+      <nav class="top-nav" aria-label="주 메뉴">
+        <button class="nav-link" type="button" data-action="featured">FEATURED</button>
+        <a class="nav-link nav-anchor" href="guide.html">GUIDES</a>
+        <div class="menu-wrap">
+          <button class="nav-link game-list-button" type="button" aria-expanded="false">
+            GAME LIST <span class="caret">◆</span>
+          </button>
+          <div class="game-menu" role="menu" aria-label="게임 목록"></div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-live="polite">
+        <div class="hero-media" aria-hidden="true">
+          <img id="hero-image" src="assets/ultrakill.png" alt="">
+          <div class="hero-shade"></div>
+          <div class="scanlines"></div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">WELCOME TO THE ARCHIVE</p>
+            <h1 id="hero-title">ULTRAKILL</h1>
+            <p id="hero-description" class="hero-description">속도, 이동, 무기 조합을 중심으로 전투하는 초고속 스타일 FPS.</p>
+            <div class="hero-actions">
+              <button class="primary-button" type="button">START GUIDE</button>
+              <button class="ghost-button" id="sound-toggle" type="button">SOUND OFF</button>
+            </div>
+          </div>
+
+          <aside class="hero-status" aria-label="현재 게임 정보">
+            <p class="status-label">CURRENT ENTRY</p>
+            <strong id="status-title">ULTRAKILL</strong>
+            <p id="status-genre">FPS · ACTION</p>
+            <div class="status-line"><span></span></div>
+            <p class="status-note">START GUIDE 또는 게임 목록을 눌러 가이드 열기</p>
+          </aside>
+        </div>
+
+        <div class="slider-footer">
+          <div class="slide-counter"><span id="current-index">01</span> / <span id="total-count">13</span></div>
+          <div class="progress"><span id="progress-bar"></span></div>
+          <span id="footer-genre">FPS · ACTION</span>
+        </div>
+      </section>
+
+      <section class="selector-section" aria-label="게임 선택">
+        <button class="slider-arrow" id="prev-button" type="button" aria-label="이전 게임">←</button>
+        <div class="game-track" id="game-track"></div>
+        <button class="slider-arrow" id="next-button" type="button" aria-label="다음 게임">→</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>PLAY BETTER</span><i></i><span>LEARN FASTER</span><i></i><span>MASTER EVERY GAME</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
